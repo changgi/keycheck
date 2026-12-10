@@ -1,9 +1,9 @@
-/* Datasetcheck — 행정정보 데이터세트 등록·선별 대장 판정
-   어휘: 데이터 대장의 서늘한 청록, 깊은 청록 잉크, 경고의 붉은 표시. 숫자는 tabular-nums. */
+/* Keycheck — 서고·수장고 출입·열쇠·순찰 대장 판정
+   어휘: 서고 문의 차가운 청록, 깊은 청록 잉크, 미잠금의 붉은 표시. 숫자는 tabular-nums. */
 
 :root {
-  --paper: #eef2f3;
-  --paper-2: #dce5e8;
+  --paper: #eef1ec;
+  --paper-2: #dde5dd;
   --card: #fbfcfe;
   --ink: #111820;
   --ink-2: #1b2530;
